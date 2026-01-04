@@ -12,6 +12,6 @@ from weekly brochures (Lidl, Aldi, Kaufland).
 
 ## Tech stack
 - Python + FastAPI
-- SQLite / PostgreSQL
+- SQLite
 - Open-source LLMs (Ollama)
 - Docker, Kubernetes, GitHub Actions
